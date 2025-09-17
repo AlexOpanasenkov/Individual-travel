@@ -1,0 +1,472 @@
+@media (max-width: 1740px) {
+  .tour-questions__inner::before {
+    width: 155px;
+    height: 130px;
+  }
+  .tour-questions__inner {
+    padding-left: 200px;
+  }
+  .slider {
+    margin-bottom: 60px;
+  }
+}
+
+@media (max-width: 1600px) {
+  .tours__info-flag {
+    padding: 16px 35px;
+    border-radius: 35px;
+  }
+}
+
+@media (max-width: 1430px) {
+  .tour-questions__inner::before {
+    width: 123px;
+  }
+  .tours__info-list {
+    gap: 50px;
+  }
+  .tours__info-flag {
+    padding: 16px;
+  }
+  .tours__info-date, 
+  .tours__info-price {
+    padding-left: 27px;
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1298px) {
+  .tour-accommodation__item-title-1::before,
+  .tour-accommodation__item-title-5::after {
+    background-size: contain;
+  }
+  .tour-accommodation__item-title-1 {
+    padding-left: 80px;
+  }
+  .tour-accommodation__item-description-1 {
+    padding-left: 80px;
+  }
+  .tour-accommodation__item-description-5 {
+    padding-left: 0;
+  }
+  .tour-accommodation__item-title-1, 
+  .tour-accommodation__item-title-5 {
+    font-size: 24px;
+  }
+  .tour-accommodation__item-title-5 {
+    padding-right: 58px;
+  }
+}
+
+@media (max-width: 1255px) {
+  .header__title {
+    font-size: 90px;
+  }
+  .header__info-list {
+    gap: 50px;
+  }
+  .tour-info__item {
+    font-size: 22px;
+  }
+  .tour-accommodation__wrapper-item-1 {
+    padding-left: 78px;
+    padding-right: 0px;
+  }
+  .tour-accommodation__item-title-1::before {
+    left: -60px;
+  }
+  .tour-accommodation__wrapper-item-5 {
+    padding-left: 15px;
+    padding-right: 50px;
+  }
+  .tour-accommodation__item-title-1 {
+    padding-left: 1px;
+  }
+  .tour-accommodation__item-description-1 {
+    padding-left: 24px;
+  }
+  .tour-accommodation__item-title-5::after {
+    right: 4px;
+  }
+  .tour-accommodation__item-title-1::before, 
+  .tour-accommodation__item-title-5::after {
+    width: 40px;
+    height: 40px;
+  }
+  .footer__inner {
+    gap: 0 7%;
+  }
+  .footer__list {
+    margin-right: 0px;
+  }
+  .tour-questions__inner {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 10px;
+    padding: 0 10px;
+  }
+  .tour-questions__inner::before {
+    display: none;
+  }
+}
+
+@media (max-width: 1100px) {
+  .tours__item--active .tours__info-list {
+    flex-direction: column;
+    align-items: center;
+    right: 34px;
+  }
+  .tours__item-title {
+    bottom: 205px;
+  }
+  .tours__item--active .tours__info-item + .tours__info-item {
+    display: block;
+  }
+  .tours__info-item + .tours__info-item {
+    display: none;
+  }
+  .tours__info-list {
+    left: 0;
+    right: 0;
+    justify-content: center;
+  }
+  .tour-accommodation__item-description-1 {
+    padding-left: 2px;
+  }
+}
+
+@media (max-width: 992px) {
+  body.lock {
+    overflow-y: hidden;
+  }
+  .header__logo {
+    position: relative;
+    z-index: 2;
+    padding-top: 20px;
+    padding-left: 50px;
+  }
+  .header__title {
+    font-size: 96px;
+  }
+  .menu {
+    order: 1;
+  }
+  .menu__list {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: center;
+    padding: 130px 0 70px;
+    z-index: 1;
+    transform: translateY(-100%);
+    transition: transform 0.5s ease;
+    background-color: white;
+  }
+  .menu--active .menu__list {
+    transform: translateY(0);
+  }
+  .menu--active .menu__btn::before {
+    transform: rotate(45deg);
+    top: 12px;
+  }
+  .menu--active .menu__btn::after {
+    transform: rotate(-45deg);
+    bottom: 10px;
+  }
+  .menu--active .menu__btn span {
+    opacity: 0;
+  }
+  .menu__btn {
+    display: flex;
+    z-index: 2;
+  }
+  .tour-info__top {
+    gap: 10px;
+  }
+  .tour-info__title  {
+    font-size: 24px;
+  }
+  .tour-info__description {
+    font-size: 20px;
+  }
+  .tour-info__description::before {
+    background-size: 100px;
+  }
+  .tour-info__description {
+    padding-left: 125px;
+  }
+  .tour-info__inner-wrapper {
+    display: grid;
+  }
+  .tour-info__inner-box {
+    height: 320px;
+  }
+  .tour-info__inner-box .tour-info-svg {
+    width: 89px;
+    top: 95px;
+  }
+  .tour-info__inner-box::after {
+    top: 123px;
+    font-size: 45px;
+  }
+  .tour-info__item {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .tour-info__link .tour-info__inner-arr {
+    width: 40px;
+  }
+  .tour-accommodation__item-title-1, 
+  .tour-accommodation__item-title-5 {
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+  .tour-accommodation__item-description-1,
+  .tour-accommodation__item-description-5 {
+    font-size: 14px;
+  }
+  .tour-questions__inner-title {
+    font-size: 23px;
+  }
+  .tour-questions__inner-description {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 860px) {
+  .footer__logo {
+    width: 100%;
+    text-align: center;
+  }
+  .footer__inner {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .footer__inner {
+    gap: 18px 7%;
+  }
+  .title {
+    font-size: 22px;
+  }
+  .tour-info__inner {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .tour-info__inner-box {
+  height: 275px;
+  }
+  .tour-info__inner-box .tour-info-svg {
+    width: 70px;
+  }
+  .tour-info__inner-box::after {
+    top: 132px;
+    font-size: 33px;
+  }
+  .tour-info__item {
+    font-size: 12px;
+  }
+  .tour-info__description {
+    padding-left: 147px;
+    margin-bottom: 53px;
+    font-size: 17px;
+  }
+  .tour-info__description::before {
+    width: 113px;
+    height: 77px;
+    background-size: 70px;
+    left: 38px;
+  }
+  .tour-info__link .tour-info__inner-arr {
+    width: 35px;
+  }
+  .tour-accommodation__wrapper {
+    padding-bottom: 20px;
+  }
+  .tour-accommodation__title {
+    margin-bottom: 32px;
+  }
+  .tour-accommodation__wrapper-item-1,
+  .tour-accommodation__wrapper-item-2,
+  .tour-accommodation__wrapper-item-3,
+  .tour-accommodation__wrapper-item-4,
+  .tour-accommodation__wrapper-item-5,
+  .tour-accommodation__wrapper-item-6,
+  .tour-accommodation__wrapper-item-7,
+  .tour-accommodation__wrapper-item-8 {
+    height: 250px;
+  }
+  .tour-accommodation__item-img {
+    object-fit: cover;
+    height: 100%;
+  }
+  .tour-accommodation__wrapper-item-3,
+  .tour-accommodation__wrapper-item-8 {
+    height: 159px;
+  }
+  .tour-accommodation__item-title-1, 
+  .tour-accommodation__item-title-5 {
+    margin-bottom: 2px;
+    font-size: 16px;
+  }
+  .tour-accommodation__item-description {
+    font-size: 15px;
+  }
+  .tour-accommodation__wrapper-item-link {
+    bottom: -56px;
+    font-size: 9px;
+  }
+  .tour-accommodation__item-title-1::before, 
+  .tour-accommodation__item-title-5::after {
+    background-size: 30px;
+  }
+  .tours {
+    padding: 50px 0;
+  }
+  .tours__list {
+    flex-direction: column;
+  }
+  .tours__item {
+    width: 100%;
+    height: 200px;
+    transition: height 0.5s;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 35px;
+  }
+  .tours__item.tours__item--active {
+    width: 100%;
+    height: 860px;
+  }
+  .tours__img {
+    height: 860px;
+  }
+}
+
+@media (max-width: 768px) {
+  .slider__buttons {
+    display: none;
+  }
+  .swiper-pagination {
+    display: block;
+  }
+}
+
+@media (max-width: 600px) {
+  .header__title {
+    font-size: 62px;
+  }
+  .header__info-list {
+    justify-content: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+  }
+  .social {
+    gap: 20px;
+  }
+  .tour-info__top {
+    flex-direction: column;
+    align-items: center;
+  }
+  .tour-info__title {
+    margin-bottom: 20px;
+  }
+  .tour-info__description::before {
+    left: 4px;
+  }
+  .tour-info__description {
+    padding-left: 95px;
+  }
+  .tour-info__inner-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .tour-accommodation__wrapper {
+    padding-bottom: 60px;
+  }
+  .tour-accommodation__wrapper-item-1, 
+  .tour-accommodation__wrapper-item-2, 
+  .tour-accommodation__wrapper-item-3, 
+  .tour-accommodation__wrapper-item-4, 
+  /* .tour-accommodation__wrapper-item-5,  */
+  .tour-accommodation__wrapper-item-6, 
+  .tour-accommodation__wrapper-item-7, 
+  .tour-accommodation__wrapper-item-8 {
+    height: 182px;
+  }
+  .tour-accommodation__wrapper-item-link {
+    bottom: -56px;
+    font-size: 9px;
+  }
+  .tour-accommodation__item-title-1, 
+  .tour-accommodation__item-title-5 {
+    margin-bottom: 2px;
+    font-size: 13px;
+  }
+  .tour-accommodation__item-title-5 {
+    padding-right: 47px;
+  }
+  .tour-accommodation__item-description {
+    font-size: 9px;
+  }
+  .slider {
+    margin-bottom: 20px;
+    padding: 10px 0 10px;
+  }
+  .tour-questions__inner-title {
+    font-size: 13px;
+  }
+  .tour-questions__inner-description {
+    font-size: 11px;
+  }
+  .tour-accommodation__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* чуть больше отступов для читабельности */
+  }
+
+  .tour-accommodation__wrapper > div,
+  .tour-accommodation__item-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .tour-accommodation__wrapper-item-3,
+  .tour-accommodation__wrapper-item-8 {
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 200px; /* или auto, если хочешь, чтобы по контенту */
+  }
+
+  .tour-accommodation__wrapper-item-link {
+    bottom: 20px; /* исправим из -109px */
+  }
+}
+
+@media (max-width: 460px) {
+  .header__logo svg {
+    width: 110px;
+  }
+  .header__top {
+    padding: 10px 0;
+  }
+  .tour-accommodation__wrapper-item-1 {
+    padding-left: 0;
+  }
+  .tour-accommodation__wrapper-item-5 {
+    padding-left: 3px;
+    padding-right: 3px;
+  }
+  .tour-accommodation__item-title-5::after {
+    position: relative;
+  }
+  .tours__item.tours__item--active {
+    height: 540px;
+  }
+}
+
+
+  
